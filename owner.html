@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پنل صاحبان دارایی | آوند</title>
+<meta name="description" content="ثبت دارایی، بارگذاری مستندات، وضعیت ارزیابی و واگذاری، علاقه‌مندی سرمایه‌گذاران و پرونده‌های احیا.">
+<meta name="theme-color" content="#0F2438"><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="owner">
+<a class="skip" href="#main">پرش به محتوا</a>
+<av-header></av-header>
+<main id="main">
+  <section class="hero" style="padding-bottom:28px"><div class="wrap wide between">
+    <div><span class="eyeb">پنل اختصاصی</span><h1 style="font-size:clamp(28px,3.6vw,42px)">پنل صاحبان دارایی</h1>
+      <p class="lead">دارایی خود را ثبت کنید، مستندات را بارگذاری نمایید و وضعیت ارزیابی، مذاکره و واگذاری را پیگیری کنید.</p></div>
+    <div class="field" style="min-width:260px"><label for="who">پروفایل مالک (نمونه)</label><select class="sel" id="who"></select></div>
+  </div></section>
+  <section class="wrap wide sec tight">
+    <div id="gate"></div>
+    <div id="body" hidden>
+      <div class="kpis" id="kpis"></div>
+      <div class="shead"><div><span class="eyeb">دارایی‌های من</span><h2>پرونده‌های ثبت‌شده</h2></div></div>
+      <div class="g3" id="myAssets"></div>
+      <form class="card mt2" id="assetForm" novalidate>
+        <span class="eyeb">ثبت دارایی جدید</span><h3 class="mb">معرفی دارایی برای بررسی و ارزش‌گذاری</h3>
+        <div class="frow3 mb">
+          <div class="field" data-f="asTitle"><label for="asTitle">عنوان دارایی <i>*</i></label><input class="inp" id="asTitle" placeholder="مثلاً کارخانهٔ قطعات پلیمری"><span class="er">عنوان را وارد کنید</span></div>
+          <div class="field"><label for="asCat">دستهٔ دارایی</label><select class="sel" id="asCat"><option value="industry">کارخانه و واحد تولیدی</option><option value="company">شرکت و کسب‌وکار</option><option value="tourism">هتل و گردشگری</option><option value="commercial">مجتمع تجاری</option><option value="project">پروژهٔ نیمه‌تمام</option><option value="machinery">ماشین‌آلات</option><option value="equity">سهام و مشارکت</option><option value="operating">دارایی قابل بهره‌برداری</option></select></div>
+          <div class="field"><label for="asCity">شهر</label><input class="inp" id="asCity" placeholder="مثلاً اصفهان"></div>
+        </div>
+        <div class="frow3 mb">
+          <div class="field" data-f="asValue"><label for="asValue">ارزش اعلامی (میلیارد تومان) <i>*</i></label><input class="inp" id="asValue" inputmode="numeric"><span class="er">مبلغ معتبر وارد کنید</span></div>
+          <div class="field" data-f="asCap"><label for="asCap">سرمایهٔ موردنیاز (میلیارد) <i>*</i></label><input class="inp" id="asCap" inputmode="numeric"><span class="er">مبلغ معتبر وارد کنید</span></div>
+          <div class="field"><label for="asModel">مدل پیشنهادی معامله</label><select class="sel" id="asModel"><option>فروش کامل دارایی یا کسب‌وکار</option><option>واگذاری بخشی از سهام</option><option>مشارکت در سرمایه‌گذاری</option><option>مشارکت در سود و زیان</option><option>تأمین مالی پروژه</option><option>واگذاری بهره‌برداری یا مدیریت</option><option>خرید و توسعه با هدف فروش مجدد</option></select></div>
+        </div>
+        <div class="frow mb">
+          <div class="field"><label for="asDomain">حوزهٔ فعالیت</label><input class="inp" id="asDomain" placeholder="مثلاً تولید قطعات خودرو"></div>
+          <div class="field"><label for="asDebt">بدهی و تعهدات (محرمانه)</label><input class="inp" id="asDebt"></div>
+        </div>
+        <div class="field mb"><label for="asTerms">شرایط مالک (محرمانه)</label><input class="inp" id="asTerms" placeholder="مثلاً حفظ مدیریت عامل"></div>
+        <div class="field mb" data-f="asSummary"><label for="asSummary">خلاصهٔ عمومی دارایی <i>*</i></label><textarea class="ta" id="asSummary" placeholder="وضعیت فعلی، ظرفیت، دلیل واگذاری یا جذب سرمایه…"></textarea><span class="er">حداقل ۲۰ نویسه بنویسید</span></div>
+        <button class="btn p" type="submit">ثبت دارایی و ایجاد پرونده</button>
+        <p class="xs muted mt">پس از ثبت، پرونده در مرحلهٔ غربالگری قرار می‌گیرد؛ اطلاعات محرمانه تنها پس از تأیید شما به سرمایه‌گذار واجد شرایط نمایش داده می‌شود.</p>
+      </form>
+      <div class="shead mt2"><div><span class="eyeb">تقاضا</span><h2>علاقه‌مندی سرمایه‌گذاران</h2></div></div>
+      <div id="interest"></div>
+      <div class="shead mt2"><div><span class="eyeb">احیا و مدیریت</span><h2>پرونده‌های من</h2></div><a class="link" href="revival.html">درخواست جدید</a></div>
+      <div id="myCases"></div>
+    </div>
+  </section>
+</main>
+<av-footer></av-footer>
+<script src="assets/js/data.js"></script><script src="assets/js/core.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>

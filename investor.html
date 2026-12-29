@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پنل سرمایه‌گذاران | آوند</title>
+<meta name="description" content="پرونده‌های منطبق با ترجیحات سرمایه‌گذاری، وضعیت محرمانگی، درخواست‌های دسترسی و خط لولهٔ معاملات.">
+<meta name="theme-color" content="#0F2438"><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="investor">
+<a class="skip" href="#main">پرش به محتوا</a>
+<av-header></av-header>
+<main id="main">
+  <section class="hero" style="padding-bottom:28px"><div class="wrap wide between">
+    <div><span class="eyeb">پنل اختصاصی</span><h1 style="font-size:clamp(28px,3.6vw,42px)">پنل سرمایه‌گذاران</h1>
+      <p class="lead">پرونده‌های منطبق، وضعیت توافق‌نامهٔ محرمانگی، درخواست‌های دسترسی و معاملات در جریان.</p></div>
+    <div class="field" style="min-width:260px"><label for="who">پروفایل سرمایه‌گذار (نمونه)</label><select class="sel" id="who"></select></div>
+  </div></section>
+  <section class="wrap wide sec tight">
+    <div id="gate"></div>
+    <div id="body" hidden>
+      <div class="kpis" id="kpis"></div>
+      <div class="g2" style="align-items:start">
+        <div class="card"><span class="eyeb">پروفایل سرمایه‌گذاری</span><div id="profile"></div></div>
+        <form class="card" id="prefForm" novalidate><span class="eyeb">ترجیحات</span><h3 class="mb">به‌روزرسانی دامنه و بخش‌های هدف</h3>
+          <div class="frow mb"><div class="field"><label for="pfMin">حداقل سرمایه (میلیارد)</label><input class="inp" id="pfMin" inputmode="numeric"></div>
+            <div class="field"><label for="pfMax">حداکثر سرمایه (میلیارد)</label><input class="inp" id="pfMax" inputmode="numeric"></div></div>
+          <div class="frow mb"><div class="field"><label for="pfRisk">ریسک‌پذیری</label><select class="sel" id="pfRisk"><option value="low">پایین</option><option value="mid">متوسط</option><option value="high">بالا</option></select></div>
+            <div class="field"><label for="pfHorizon">افق سرمایه‌گذاری</label><input class="inp" id="pfHorizon"></div></div>
+          <div class="field mb"><label>بخش‌های هدف</label><div class="g2" id="secBoxes" style="gap:8px"></div></div>
+          <button class="btn p" type="submit">ذخیرهٔ ترجیحات</button></form>
+      </div>
+      <div class="shead mt2"><div><span class="eyeb">فرصت‌های منطبق</span><h2>پرونده‌های پیشنهادی</h2></div><a class="link" href="market.html">همهٔ پرونده‌ها</a></div>
+      <div class="g3" id="matched"></div>
+      <div class="shead mt2"><div><span class="eyeb">محرمانگی</span><h2>درخواست‌های دسترسی</h2></div></div>
+      <div id="accessList"></div>
+      <div class="shead mt2"><div><span class="eyeb">معاملات</span><h2>خط لولهٔ من</h2></div></div>
+      <div id="myDeals"></div>
+    </div>
+  </section>
+</main>
+<av-footer></av-footer>
+<script src="assets/js/data.js"></script><script src="assets/js/core.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>

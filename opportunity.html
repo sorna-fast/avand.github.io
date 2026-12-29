@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پروندهٔ دیجیتال دارایی | آوند</title>
+<meta name="description" content="پروندهٔ دیجیتال هر فرصت: مشخصات، ارزش تقریبی، سرمایهٔ موردنیاز، مدل معامله، ارزیابی، مستندات، مذاکرات و وضعیت واگذاری.">
+<meta name="theme-color" content="#0F2438"><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="opportunity">
+<a class="skip" href="#main">پرش به محتوا</a>
+<av-header></av-header>
+<main id="main">
+  <section class="hero" style="padding-bottom:32px"><div class="wrap wide">
+    <div class="between mb"><nav class="xs muted"><a class="link" href="market.html">بازار دارایی‌ها</a> ‹ پروندهٔ دیجیتال</nav>
+      <div class="field" style="min-width:280px"><label for="picker">انتخاب پرونده</label><select class="sel" id="picker"></select></div></div>
+    <div id="head"></div>
+    <div class="figures mt2" id="figures"></div>
+  </div></section>
+
+  <section class="wrap wide sec tight" id="dossier">
+    <div class="tabs">
+      <button class="on" data-tab="overview">نمای کلی</button><button data-tab="specs">مشخصات و مالی</button>
+      <button data-tab="eval">ارزیابی کارشناسی</button><button data-tab="docs">مستندات</button>
+      <button data-tab="conf">اطلاعات محرمانه</button><button data-tab="neg">مذاکرات</button><button data-tab="status">وضعیت واگذاری</button>
+    </div>
+    <div class="pane on" data-pane="overview" id="p-overview"></div>
+    <div class="pane" data-pane="specs" id="p-specs"></div>
+    <div class="pane" data-pane="eval" id="p-eval"></div>
+    <div class="pane" data-pane="docs" id="p-docs"></div>
+    <div class="pane" data-pane="conf" id="p-conf"></div>
+    <div class="pane" data-pane="neg" id="p-neg"></div>
+    <div class="pane" data-pane="status" id="p-status"></div>
+  </section>
+</main>
+<av-footer></av-footer>
+<script src="assets/js/data.js"></script><script src="assets/js/core.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>
